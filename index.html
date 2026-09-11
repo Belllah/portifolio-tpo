@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <title>Portifólio - TPO</title>
+</head>
+
+<!-- =====================================================
+         CONTROLE DAS ABAS
+         Os radio buttons ficam escondidos pelo CSS.
+    ====================================================== -->
+
+<input type="radio" name="aba" id="capa" checked>
+<input type="radio" name="aba" id="identificacao">
+<input type="radio" name="aba" id="casos-01">
+<input type="radio" name="aba" id="casos-03">
+<input type="radio" name="aba" id="caso-05">
+<input type="radio" name="aba" id="projetos">
+
+
+<!-- =====================================================
+         CONTAINER PRINCIPAL
+    ====================================================== -->
+
+<main class="dossie">
+
+
+    <!-- =================================================
+             ABAS
+        ================================================== -->
+
+    <nav class="abas">
+
+        <label for="capa" class="aba aba-capa">
+            <i data-lucide="folder-open" aria-hidden="true"></i>
+            Capa
+        </label>
+
+        <label for="identificacao" class="aba aba-identificacao">
+            <i data-lucide="user-round" aria-hidden="true"></i>
+            Identificação
+        </label>
+
+        <label for="casos-01" class="aba aba-amarela">
+            <i data-lucide="file-text" aria-hidden="true"></i>
+            Caso 01 e 02
+        </label>
+
+        <label for="casos-03" class="aba aba-verde">
+            <i data-lucide="layers-3" aria-hidden="true"></i>
+            Caso 03 e 04
+        </label>
+
+        <label for="caso-05" class="aba aba-ciano">
+            <i data-lucide="clipboard-check" aria-hidden="true"></i>
+            Caso 05
+        </label>
+
+        <label for="projetos" class="aba aba-rosa">
+            <i data-lucide="briefcase-business" aria-hidden="true"></i>
+            Projetos
+        </label>
+
+    </nav>
+
+
+    <!-- =================================================
+             PASTA
+        ================================================== -->
+
+    <section class="pasta">
+
+
+        <!-- =================================================
+                 CAPA
+            ================================================== -->
+
+        <section class="pagina pagina-capa">
+
+            <div class="ano">
+                ANO: 2026
+            </div>
+
+            <div class="capa-conteudo">
+
+                <span class="mini-titulo">
+                    DOSSIÊ DE INVESTIGAÇÃO
+                </span>
+
+                <h1>
+                    TÉCNICAS DE
+                    PROGRAMAÇÃO I
+                </h1>
+
+                <p class="frase">
+                    "Todo código deixa uma pista."
+                </p>
+
+
+                <div class="descricao-capa-layout">
+
+                    <div class="descricao-capa">
+
+                        <p>
+                            Este dossiê reúne minha trajetória durante a disciplina de Técnicas de Programação I. Aqui
+                            estão
+                            registradas as principais descobertas, atividades, projetos e aprendizados desenvolvidos ao
+                            longo do semestre.
+                        </p>
+
+                    </div>
+
+                    <div class="foto-capa">
+                        <div class="foto-placeholder">
+                            <img src="img/logica-de-programacao.webp" alt="Foto de Cubo Mágico">
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="dados-capa">
+
+                    <p>
+                        <strong>CURSO:</strong>
+                        Desenvolvimento de Software Multiplataforma
+                    </p>
+
+                    <p>
+                        <strong>INSTITUIÇÃO:</strong>
+                        Faculdade de Tecnologia de Indaiatuba
+                    </p>
+
+                    <p>
+                        <strong>INVESTIGADORA:</strong>
+                        Isabella de Oliveira
+                    </p>
+
+                    <p>
+                        <strong>STATUS DO ARQUIVO:</strong>
+                        <span>Em andamento</span>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="rodape-capa">
+
+                <p>
+                    CENTRAL DE INVESTIGAÇÕES COMPUTACIONAIS
+                </p>
+
+                <span>
+                    Todo código deixa uma pista!
+                </span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+                 IDENTIFICAÇÃO
+            ================================================== -->
+
+        <section class="pagina pagina-identificacao">
+
+            <header class="cabecalho-pagina">
+
+                <div>
+                    <span class="codigo-arquivo">
+                        ARQUIVO #001
+                    </span>
+
+                    <h1>FICHA DE IDENTIFICAÇÃO</h1>
+                </div>
+
+            </header>
+
+
+            <div class="identificacao-grid">
+
+
+                <!-- INFORMAÇÕES -->
+
+                <div class="dados-investigadora">
+
+                    <div class="dados-basicos">
+
+                        <p>
+                            <strong>Área:</strong>
+                            Desenvolvimento de software
+                        </p>
+
+                        <p>
+                            <strong>Especialidade atual:</strong>
+                            Front-end
+                        </p>
+
+                        <p>
+                            <strong>Formação:</strong>
+                            Técnico Integrado ao Ensino Médio em Informática para Internet e Cursando DSM
+                        </p>
+
+                    </div>
+
+
+                    <div class="texto-perfil">
+
+                        <h2>Quem sou?</h2>
+
+                        <p>
+                            Meu nome é Isabella de Oliveira, tenho 18 anos e atualmente trabalho na Brasa Tecnologia.
+                            Comecei meu primeiro emprego em dezembro do ano passado, aos 17 anos, como trainee. Nesse
+                            período, aprendi a utilizar ferramentas como Figma e a desenvolver landing pages para a web.
+                            Recentemente, passei para a posição de estágio, onde estou aprendendo tanto Front-end quanto
+                            Back-end, com foco no desenvolvimento de sistemas.
+                        </p>
+
+                        <p>
+                            Além da experiência profissional, fiz o Ensino Técnico Integrado ao Ensino Médio em
+                            Informática para Internet no Instituto Federal de Salto, onde desenvolvi conhecimentos na
+                            área de tecnologia. No futuro, pretendo me especializar em Front-end e Design.
+                        </p>
+
+                        <p>
+                            Também tenho interesse em ter uma área paralela relacionada aos animais, com o objetivo de
+                            cursar Medicina Veterinária voltada para animais silvestres. </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FOTO PRINCIPAL -->
+
+                <div class="foto-principal">
+
+                    <div class="foto-placeholder">
+                        <img src="img/foto-principal.png" alt="Foto de Isabella de Oliveira"
+                            style="width: 100%; height: 100%;">
+                    </div>
+
+                    <span>
+                        ISABELLA DE OLIVEIRA
+                    </span>
+                    <div class="foto-placeholder">
+                        <img src="img/foto-principal-2.jpg" alt="Foto de Isabella de Oliveira"
+                            style="width: 100%; height: 100%;">
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- FOTOS / EVIDÊNCIAS -->
+
+            <div class="fotos-evidencias">
+
+                <div class="foto-card foto-card-documentario">
+                    <div class="foto-placeholder">
+                        <img src="img/foto-evidencia-1.jpg" alt="Foto de evidência" style="width: 100%; height: 100%;">
+                    </div>
+
+                    <span>FORMATURA IFSP</span>
+
+                    <i class="seta-documentario" data-lucide="corner-down-right" aria-hidden="true"></i>
+                </div>
+
+
+                <div class="foto-card foto-inclinada">
+                    <div class="foto-placeholder">
+                        <img src="img/foto-evidencia-2.jpg" alt="Foto de evidência" style="width: 100%; height: 100%;">
+                    </div>
+
+                    <span>REGISTRO</span>
+                </div>
+
+
+                <div class="foto-card">
+                    <div class="foto-placeholder">
+                        <img src="img/foto-evidencia-3.jpg" alt="Foto de evidência" style="width: 100%; height: 100%;">
+                    </div>
+
+                    <span>VERSÃO MINI ISA</span>
+                </div>
+
+            </div>
+
+
+            <div class="anotacao-documentario">
+                <span class="codigo-anotacao">NOVA PISTA</span>
+
+                <strong>PROJETO FINAL — DOCUMENTÁRIO</strong>
+
+                <p>
+                    Registro da criação de um documentário desenvolvido como projeto final do curso técnico.
+                    O documentário foi feito em grupo e contou com entrevista aos professores sobre a importância do
+                    meio ambiente e do oceano.
+                </p>
+
+                <span class="link-documentario"><a href="https://youtu.be/sClXYxopbAE?si=rIhgce5or6-MoBN4"
+                    target="_blank" rel="noopener noreferrer" aria-label="Acessar documentário">Acessar documentário</a> <i data-lucide="external-link"
+                        aria-hidden="true"></i></span>
+                </div>
+
+
+            <!-- CURIOSIDADES -->
+
+            <div class="curiosidades">
+
+                <h2>Curiosidades:</h2>
+
+                <p>01 — já pensei em ser perita criminal ou investigadora (por isso o conceito de investigação)</p>
+                <p>02 — Sei tocar violino e sou muito eclética em relação a música</p>
+                <p>03 — Tenho uma hamster e já tive diversos roedores</p>
+                <p>04 — Pretendo seguir na área de front e ampliar ainda mais meus conhecimentos de design</p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+                 CASOS 01 E 02
+            ================================================== -->
+
+        <section class="pagina pagina-casos-01">
+
+            <article class="caso">
+
+                <h1>CASO 001 - PRIMEIRO CONTATO</h1>
+
+                <div class="informacoes-caso">
+
+                    <strong>DATA:</strong> 07/08/2026
+                    <strong>STATUS:</strong> CONCLUÍDO
+                    <strong>TIPO:</strong> INTRODUÇÃO
+
+                </div>
+
+
+                <div class="bloco-texto">
+
+                    <h2>Ocorrência</h2>
+
+                    <p>
+                        O primeiro contato com a disciplina foi marcado pela apresentação de Técnicas de Programação I e
+                        pela compreensão de como seria o caminho percorrido durante o semestre.
+                    </p>
+
+                </div>
+
+
+                <div class="bloco-texto">
+
+                    <h2>Descoberta</h2>
+
+                    <p>
+                        A investigação começa entendendo o caminho que será percorrido. Antes de escrever novos códigos,
+                        é necessário compreender quais conceitos serão investigados e como eles serão aplicados durante
+                        a disciplina.
+                    </p>
+
+                </div>
+
+
+                <div class="bloco-texto">
+
+                    <h2>Evidências coletadas</h2>
+
+                    <ul>
+                        <li> Apresentação da disciplina;</li>
+                        <li> Conhecimento sobre os objetivos da matéria;</li>
+                        <li> Introdução à proposta das atividades;</li>
+                        <li> Primeiro contato com a organização do semestre.</li>
+                    </ul>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- CASO 002 -->
+
+            <article class="caso">
+
+                <h1>CASO 002 - O RETORNO DO PYTHON</h1>
+
+                <div class="informacoes-caso">
+
+                    <strong>DATA:</strong> 14/08/2026
+                    <strong>STATUS:</strong> CONCLUÍDO
+                    <strong>TIPO:</strong> REVISÃO + NOVO CONCEITO
+
+                </div>
+
+
+                <div class="bloco-texto">
+
+                    <h2>Ocorrência</h2>
+
+                    <p>
+                        Python retorna ao caso como uma linguagem já conhecida. Como seus fundamentos haviam sido
+                        estudados anteriormente, a aula funcionou principalmente como uma revisão antes da introdução a
+                        um novo modo de estruturar programas: a Programação Orientada a Objetos.
+                        A disciplina utiliza Python como uma das linguagens de mercado para trabalhar conceitos de
+                        orientação a objetos.
+                    </p>
+
+                </div>
+
+
+                <div class="bloco-texto">
+
+                    <h2>Nova pista encontrada</h2>
+
+                    <p>
+                        <strong>POO — PROGRAMAÇÃO ORIENTADA A OBJETOS</strong>
+                    </p>
+
+                    <p>
+                        A Programação Orientada a Objetos permite organizar o código a partir de objetos, suas
+                        características e seus comportamentos, aproximando a estrutura do programa de elementos
+                        encontrados no mundo real.
+                    </p>
+
+                </div>
+
+
+                <!-- CARDS DOS CONCEITOS -->
+
+                <div class="titulo-evidencias">
+                    EVIDÊNCIAS PRINCIPAIS
+                </div>
+
+
+                <div class="conceitos-grid">
+
+                    <div class="conceito">
+                        <h3>CLASSES</h3>
+
+                        <p>
+                            Funcionam como um modelo ou molde que define as características e comportamentos que os
+                            objetos poderão possuir. </p>
+                    </div>
+
+
+                    <div class="conceito">
+                        <h3>OBJETOS</h3>
+
+                        <p>
+                            São instâncias concretas de uma classe, representando elementos que possuem seus próprios
+                            dados.
+                        </p>
+                    </div>
+
+
+                    <div class="conceito">
+                        <h3>ENCAPSULAMENTO</h3>
+
+                        <p>
+                            Busca proteger os dados e esconder detalhes internos da implementação, permitindo controlar
+                            como determinadas informações são acessadas ou modificadas.
+                        </p>
+                    </div>
+
+
+                    <div class="conceito">
+                        <h3>HERANÇA</h3>
+
+                        <p>
+                            Permite que uma classe filha aproveite características e comportamentos de uma classe pai,
+                            evitando repetição de código.
+                        </p>
+                    </div>
+
+
+                    <div class="conceito">
+                        <h3>POLIMORFISMO</h3>
+
+                        <p>
+                            Permite que diferentes objetos respondam a um mesmo comando de maneiras diferentes.
+                        </p>
+                    </div>
+
+
+                    <div class="missao">
+
+                        <h3>Missão da aula</h3>
+
+                        <p>
+                            Analisar diferentes situações e identificar onde os conceitos de Programação Orientada a
+                            Objetos poderiam ser aplicados.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+
+        <!-- =================================================
+                 CASOS 03 E 04
+            ================================================== -->
+
+        <section class="pagina pagina-casos-03">
+
+            <!-- CASO 003 -->
+
+            <article class="caso">
+
+                <h1>CASO 003 - CRIANDO CENÁRIOS</h1>
+
+                <div class="informacoes-caso">
+
+                    <strong>DATA:</strong> 21/08/2026
+                    <strong>STATUS:</strong> CONCLUÍDO
+                    <strong>TIPO:</strong> TRABALHO EM EQUIPE
+
+                </div>
+
+
+                <div class="bloco-texto">
+
+                    <h2>Ocorrência</h2>
+
+                    <p>
+                        A investigação deixou de analisar apenas cenários prontos. Dessa vez, o desafio foi criar nossas
+                        próprias situações utilizando os conceitos de POO.
+                    </p>
+
+                </div>
+
+
+                <!-- DUAS COLUNAS -->
+
+                <div class="duas-colunas">
+
+                    <div>
+
+                        <h2>Equipe</h2>
+
+                        <p>
+                            5 INVESTIGADORES
+                            Cada integrante ficou responsável pela criação de um cenário que posteriormente seria
+                            apresentado para a turma.
+                        </p>
+
+                        <ul>
+                            <li>TAVERNA</li>
+                            <li>BARCO PIRATA</li>
+                            <li>ALDEIA</li>
+                            <li>CINEMA</li>
+                            <li>HOTEL PET</li>
+                        </ul>
+
+                    </div>
+
+
+                    <div>
+
+                        <h2>Missão</h2>
+
+                        <p>
+                            Criar um cenário que pudesse ser representado através da Programação Orientada a Objetos,
+                            identificando classes, objetos, características, comportamentos e relações entre os
+                            elementos.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="bloco-texto">
+
+                    <h2>Cenários identificados</h2>
+
+                    <p>
+                        Entre os cenários desenvolvidos pela equipe, um dos casos investigados foi o navio pirata "A
+                        Sombra dos Sete Mares".
+                        O cenário foi utilizado para representar os conceitos de Programação Orientada a Objetos através
+                        de personagens, funções e relações entre os integrantes da tripulação.
+                    </p>
+
+                </div>
+
+
+                <div class="bloco-texto">
+
+                    <h2>Evidência adicional</h2>
+
+                    <p>
+                        Além da criação do cenário, cada integrante deveria apresentar uma representação em código,
+                        utilizando boas práticas de programação.
+                    </p>
+
+                </div>
+
+
+                <div class="destaque">
+
+                    <strong>
+                        <label for="projetos">ARQUIVO COMPLETO</label>
+                        → ABA PROJETOS
+                    </strong>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- CASO 004 -->
+
+            <article class="caso">
+
+                <h1>CASO 004 - APRESENTAÇÃO</h1>
+
+                <div class="informacoes-caso">
+
+                    <strong>DATA:</strong> 28/08/2026
+                    <strong>STATUS:</strong> CONCLUÍDO
+                    <strong>TIPO:</strong> APRESENTAÇÃO
+
+                </div>
+
+
+                <div class="bloco-texto">
+
+                    <h2>Ocorrência</h2>
+
+                    <p>Explicar o cenário criado, apresentar como os conceitos de POO foram utilizados e demonstrar sua
+                        representação através do código.
+                    </p>
+
+                </div>
+
+
+                <div class="bloco-texto">
+
+                    <h2>Objetivo</h2>
+
+                    <p>
+                        Explicar o cenário criado, apresentar como os conceitos de POO foram utilizados e demonstrar sua
+                        representação através do código.
+                    </p>
+
+                </div>
+
+
+                <div class="bloco-texto">
+
+                    <h2>Resultado</h2>
+
+                    <p>
+                        A atividade permitiu observar diferentes maneiras de aplicar os mesmos conceitos de programação
+                        em situações completamente diferentes.
+                    </p>
+
+                </div>
+
+
+                <div class="relatorio">
+
+                    <h2>RELATÓRIO DE OCORRÊNCIA</h2>
+
+                    <p>
+                        Após as apresentações, a turma foi liberada para participar de um evento de outro semestre, que
+                        contou com comidas típicas de Festa Junina.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+
+        <!-- =================================================
+                 CASO 05
+            ================================================== -->
+
+        <section class="pagina pagina-caso-05">
+
+            <article class="caso caso-final">
+
+                <h1>CASO 005 - O TESTE</h1>
+
+                <div class="informacoes-caso">
+
+                    <strong>DATA:</strong> 04/09/2026
+                    <strong>STATUS:</strong> CONCLUÍDO
+                    <strong>TIPO:</strong> AVALIAÇÃO INDIVIDUAL
+
+                </div>
+
+
+                <div class="bloco-texto">
+
+                    <h2>Ocorrência</h2>
+
+                    <p>
+                        Após as atividades práticas e apresentações, chegou o momento de verificar individualmente os
+                        conhecimentos adquiridos durante as primeiras etapas da disciplina.
+                    </p>
+
+                </div>
+
+
+                <div class="bloco-texto">
+
+                    <h2>Conteúdos investigados</h2>
+
+                    <ul>
+                        <li>Classes</li>
+                        <li>Objetos</li>
+                        <li>Encapsulamento</li>
+                        <li>Herança</li>
+                        <li>Polimorfismo</li>
+                        <li>Análise de cenários</li>
+                        <li>Aplicação dos conceitos de POO</li>
+                    </ul>
+
+                </div>
+
+
+                <div class="bloco-texto">
+
+                    <p>
+                        Esses conceitos fazem parte dos principais conteúdos previstos para a avaliação prática da
+                        disciplina.
+                    </p>
+
+                </div>
+
+
+                <div class="caso-aberto">
+
+                    <p>
+                        O caso ainda não foi encerrado.
+                    </p>
+
+                    <p>
+                        Novas aulas, projetos, códigos e
+                        descobertas serão adicionados a este
+                        dossiê conforme a investigação avançar.
+                    </p>
+
+                    <strong>
+                        PRÓXIMA EVIDÊNCIA: A DEFINIR...
+                    </strong>
+
+                </div>
+
+
+                <div class="investigacao">
+
+                    <strong>
+                        INVESTIGAÇÃO EM ANDAMENTO.
+                    </strong>
+
+                    <span>
+                        NOVAS PISTAS SERÃO ADICIONADAS.
+                    </span>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+
+        <!-- =================================================
+                 PROJETOS
+            ================================================== -->
+
+        <section class="pagina pagina-projetos">
+
+            <header class="cabecalho-pagina">
+
+                <span class="codigo-arquivo">
+                    ARQUIVO #005
+                </span>
+
+                <h1>
+                    ARQUIVO DE EVIDÊNCIAS
+                </h1>
+
+                <p>
+                    ATIVIDADES E PROJETOS
+                </p>
+
+            </header>
+
+
+            <div class="introducao-projetos">
+
+                <p>
+                    Toda investigação precisa de provas. Nesta seção estão reunidos os principais projetos e atividades
+                    desenvolvidos durante a disciplina.
+                    As primeiras etapas da disciplina permitiram revisar conceitos de programação em Python e aprofundar
+                    o contato com a Programação Orientada a Objetos.
+                    Através das aulas, análises de cenários e atividades práticas, foi possível compreender como classes
+                    e objetos podem ser utilizados para organizar informações e comportamentos dentro de um programa.
+                </p>
+
+            </div>
+
+
+            <!-- PROJETOS -->
+
+            <div class="projetos-grid">
+                <article class="projeto-card projeto-roxo">
+
+                    <span>ARQUIVO #001</span>
+
+                    <h2>
+                        PROJETO POO (ESCOPO)
+                    </h2>
+
+                    <p>
+                        PROJETO DESENVOLVIDO EM GRUPO PARA UTILIZAR CONCEITOS DE POO COMO SOLUÇÃO PARA UM PROBLEMA
+                        EVIDENCIADO PELA EQUIPE.
+                    </p>
+
+                    <a href="docs/ProjetoPOO.pdf" target="_blank">
+                        <i data-lucide="eye" aria-hidden="true"></i>
+                        VER EVIDÊNCIA
+                    </a>
+
+                </article>
+
+                <article class="projeto-card projeto-amarelo">
+
+                    <span>ARQUIVO #002</span>
+
+                    <h2>
+                        ATIVIDADE EM DUPLA
+                    </h2>
+
+                    <p>
+                        ATIVIDADE FEITA EM SALA SOBRE CENÁRIOS DE POO, ONDE A DUPLA RESPONDEU PERGUNTAS SOBRE O DEVIDO
+                        CENÁRIO.
+                    </p>
+
+                    <a href="docs/TÉCNICAS DE PROGRAMAÇÃO.pdf" target="_blank">
+                        <i data-lucide="eye" aria-hidden="true"></i>
+                        VER EVIDÊNCIA
+                    </a>
+
+                </article>
+
+
+                <article class="projeto-card projeto-verde">
+
+                    <span>ARQUIVO #003</span>
+
+                    <h2>
+                        CENÁRIOS DA APRESENTAÇÃO EM GRUPO
+                    </h2>
+
+                    <p>
+                        ATIVIDADE REALIZADA EM GRUPO DE CINCO INTEGRANTES, ONDE CADA UM CRIOU UM CENÁRIO DIFERENTE PARA
+                        REPRESENTAR OS CONCEITOS DE POO E APRESENTAR PARA A SALA.
+                    </p>
+
+                    <a href="docs/Atividade POO.pdf" target="_blank">
+                        <i data-lucide="eye" aria-hidden="true"></i>
+                        VER EVIDÊNCIA
+                    </a>
+
+                </article>
+
+                <article class="projeto-card projeto-rosa">
+
+                    <span>ARQUIVO #004</span>
+
+                    <h2>
+                        PROTÓTIPO DO PORTIFÓLIO
+                    </h2>
+
+                    <p>
+                        PROTÓTIPO DESENVOLVIDO NO FIGMA PARA PLANEJAR A ESTRUTURA VISUAL, A ORGANIZAÇÃO DAS ABAS E A
+                        EXPERIÊNCIA DE NAVEGAÇÃO DO PORTIFÓLIO.
+                    </p>
+                    <a href="https://www.figma.com/design/TRs8OF2fYXboT64FE8IXFu/Fatec-trabalhos?node-id=3-8&t=LrWecy3qcPL6IZ2c-1"
+                        target="_blank">
+                        <i data-lucide="eye" aria-hidden="true"></i>
+                        VER EVIDÊNCIA
+                    </a>
+                </article>
+
+            </div>
+
+        </section>
+
+    </section>
+
+</main>
+<script>
+    lucide.createIcons();
+</script>
+
+</html>
